@@ -1,0 +1,35 @@
+@keyframes animate-floating {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+@keyframes animate-showing-up {
+
+    0% {
+        scale: 0.1;
+        opacity: 0;
+        transform: rotate(0deg);
+
+    }
+
+    100% {
+        scale: 1;
+        opacity: 1;
+        transform: rotate(1800deg);
+    }
+}
+
+.animate-floating {
+    animation: animate-floating 2s ease-in-out infinite;
+}
+
+.animate-showing-up {
+    animation: animate-showing-up 1s ease-out forwards;
+}
